@@ -143,9 +143,9 @@ Add the original dataset name, source URL and licence/usage terms here before pu
 
 ## Author
 
-**YOUR NAME**
+Puraskrit Dixit
 
-GitHub: https://github.com/YOUR_GITHUB_USERNAME
+GitHub: https://github.com/puraskritdixit-netizen/
 
 ---
 
